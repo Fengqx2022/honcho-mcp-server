@@ -1,0 +1,27 @@
+{
+  "baseUrl": "https://api.honcho.dev",
+  "apiKey": "your-api-key-here",
+  "workspace": "my-workspace",
+  "peerName": "user",
+  "aiPeer": "assistant",
+  "recallMode": "hybrid",
+  "writeFrequency": "async",
+  "sessionStrategy": "per-directory",
+  "dialecticReasoningLevel": "low",
+  "dialecticDynamic": true,
+  "dialecticCadence": 20,
+  "dialecticMaxChars": 600,
+  "messageMaxChars": 25000,
+  "dialecticMaxInputChars": 10000,
+  "observation": {
+    "user": { "observeMe": true, "observeOthers": true },
+    "ai": { "observeMe": true, "observeOthers": true }
+  },
+  "hosts": {
+    "default": {
+      "aiPeer": "assistant",
+      "workspace": "my-workspace",
+      "peerName": "user"
+    }
+  }
+}
